@@ -49,6 +49,7 @@ collections:
       - { name: perex, label: "Úvod (nepovinné)", widget: text, required: false }
       - { name: body, label: Text, widget: markdown }
       - { name: koncept, label: "Koncept (zatiaľ nezverejniť)", widget: boolean, default: false, required: false }
+      - { name: skryty, label: "Skrytý (nie je v zoznamoch, len cez priamy odkaz)", widget: boolean, default: false, required: false }
 
   - name: stranky
     label: Stránky
